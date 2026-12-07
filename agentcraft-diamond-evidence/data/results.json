@@ -1,0 +1,50 @@
+{
+ "pillars": {
+  "P1": {
+   "score": 90,
+   "score_exact": 90.4
+  },
+  "P2": {
+   "score": 100,
+   "score_exact": 100.0
+  },
+  "P3": {
+   "score": 83,
+   "score_exact": 83.0
+  },
+  "P4": {
+   "score": 83,
+   "score_exact": 82.67
+  },
+  "P5": {
+   "score": 100,
+   "score_exact": 100.0
+  },
+  "P6": {
+   "score": 86,
+   "score_exact": 86.4
+  },
+  "P7": {
+   "score": 80,
+   "score_exact": 80.33
+  }
+ },
+ "overall": 89.67,
+ "verified": 133,
+ "applied": 141,
+ "sensitivity": {
+  "raw_extractor_inspect_before_edit_0_of_3": 87.27,
+  "no_fairness_credit_for_encoded_procedure_prompts_E1_E2_E3_E6": 83.4,
+  "reviewer_reading_inspect_E4_applied_strong": 90.42,
+  "escaped_E4_defect_counted_as_P5_miss": 89.03,
+  "decision_rights_anchor_strong_67": 89.8,
+  "config_coverage_E1_also_missed": 89.11,
+  "artifact_anchoring_E1_missed": 89.22,
+  "baseline": 89.67,
+  "range": [
+   83.4,
+   90.42
+  ],
+  "stress_test_every_elite_anchor_judged_strong_outside_range": 80.82
+ }
+}

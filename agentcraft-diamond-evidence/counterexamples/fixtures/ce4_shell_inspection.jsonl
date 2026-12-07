@@ -1,0 +1,7 @@
+{"type": "user", "timestamp": "2026-09-01T10:00:01Z", "message": {"role": "user", "content": "Rename the helper in b.py and fix the typo in c.py."}}
+{"type": "assistant", "timestamp": "2026-09-01T10:00:02Z", "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "t1", "name": "Bash", "input": {"command": "grep -n helper /work/b.py && sed -n 1,40p /work/b.py"}}]}}
+{"type": "user", "timestamp": "2026-09-01T10:00:03Z", "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "x", "content": "ok"}]}}
+{"type": "assistant", "timestamp": "2026-09-01T10:00:04Z", "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "t3", "name": "Edit", "input": {"file_path": "/work/b.py", "old_string": "helper", "new_string": "assist"}}]}}
+{"type": "user", "timestamp": "2026-09-01T10:00:05Z", "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "x", "content": "ok"}]}}
+{"type": "assistant", "timestamp": "2026-09-01T10:00:06Z", "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "t5", "name": "Bash", "input": {"command": "sed -i 's/teh/the/' /work/c.py"}}]}}
+{"type": "user", "timestamp": "2026-09-01T10:00:07Z", "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "x", "content": "ok"}]}}

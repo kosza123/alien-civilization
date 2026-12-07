@@ -1,0 +1,5 @@
+{"type": "user", "timestamp": "2026-09-01T10:00:01Z", "message": {"role": "user", "content": "Plan and implement the export feature in three steps."}}
+{"type": "assistant", "timestamp": "2026-09-01T10:00:02Z", "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "t1", "name": "TaskCreate", "input": {"subject": "step 1"}}]}}
+{"type": "user", "timestamp": "2026-09-01T10:00:03Z", "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "x", "content": "ok"}]}}
+{"type": "assistant", "timestamp": "2026-09-01T10:00:04Z", "message": {"role": "assistant", "content": [{"type": "tool_use", "id": "t3", "name": "TaskCreate", "input": {"subject": "step 2"}}]}}
+{"type": "user", "timestamp": "2026-09-01T10:00:05Z", "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "x", "content": "ok"}]}}

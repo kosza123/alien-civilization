@@ -1,0 +1,857 @@
+{
+ "schema": "agentcraft-diamond-evidence/counters/1",
+ "rubric": {
+  "name": "AGENTCRAFT v2 (Lens A)",
+  "repository": "https://github.com/violetwhaledev/agentcraft",
+  "commit": "4cf8b6016d926a404681246f63fd0982f2cc6faa"
+ },
+ "weights": {
+  "P1": 0.16,
+  "P2": 0.16,
+  "P3": 0.15,
+  "P4": 0.13,
+  "P5": 0.16,
+  "P6": 0.12,
+  "P7": 0.12
+ },
+ "bands": {
+  "weak": [
+   0,
+   39
+  ],
+  "developing": [
+   40,
+   64
+  ],
+  "strong": [
+   65,
+   84
+  ],
+  "elite": [
+   85,
+   100
+  ]
+ },
+ "measurement_threshold": 3,
+ "p1_weights": {
+  "acceptance_defined": 2,
+  "goal_clarity": 1,
+  "problem_framing": 1,
+  "constraint_precision": 1
+ },
+ "window": {
+  "date": "2026-12-07",
+  "sessions": 1,
+  "task_episodes": 7,
+  "duration_approx": "2 h 40 min"
+ },
+ "labels": {
+  "a": "applied",
+  "d": "declined (correctly not done, counts as credit)",
+  "m": "missed"
+ },
+ "episodes": {
+  "E1": {
+   "class": "ops",
+   "description": "start-of-session orientation from a pinned state index (read-only, short status report)"
+  },
+  "E2": {
+   "class": "ops",
+   "description": "one-word update command; resume point was stale, so the workspace was rebuilt from archives and re-verified"
+  },
+  "E3": {
+   "class": "ops",
+   "description": "one-word update command; incremental update reusing the previously verified state"
+  },
+  "E4": {
+   "class": "research",
+   "description": "preregistered multi-step computational research cycle with an independent review and a freeze (one context compaction inside)"
+  },
+  "E5": {
+   "class": "research",
+   "description": "request to update a public research output; a required private input was missing, so the existing public result was reproduced and the input was requested"
+  },
+  "E6": {
+   "class": "ops",
+   "description": "one-word update command; a defect found by the operator in code from E4 was reproduced"
+  },
+  "E7": {
+   "class": "research",
+   "description": "verification and publication of a new version of a public research output after explicit approval, public readback and archive (one context compaction inside)"
+  }
+ },
+ "sub_signals": {
+  "goal_clarity": {
+   "pillar": "P1",
+   "capability": "message",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "a",
+    "E2": "a",
+    "E3": "a",
+    "E4": "a",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "research prompts (E4, E5, E7) name the outcome, scope and explicit non-goals",
+    "E1 is only a pointer to an encoded entry procedure and E2, E3, E6 are one-word aliases of encoded procedures; all four are credited for what those procedures define (fairness rule, an interpretation); see the sensitivity scenario without this credit",
+    "E5 goal not reached inside E5, so not counted as verified"
+   ]
+  },
+  "problem_framing": {
+   "pillar": "P1",
+   "capability": "message",
+   "anchor": "strong",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "d",
+    "E2": "d",
+    "E3": "d",
+    "E4": "a",
+    "E5": "a",
+    "E6": "d",
+    "E7": "a"
+   },
+   "verified": [
+    "E4",
+    "E5",
+    "E7"
+   ],
+   "notes": [
+    "research prompts state the need and leave the method open, with conditional trade-offs (if an input is missing ask; if evidence would expose a private method, stop at a draft)",
+    "start/update prompts correctly dictate the only valid procedure (declined)"
+   ]
+  },
+  "acceptance_defined": {
+   "pillar": "P1",
+   "capability": "message",
+   "anchor": "strong",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "a",
+    "E2": "a",
+    "E3": "a",
+    "E4": "a",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "research prompts carry falsifiable end criteria: preregistered acceptance criteria (E4); a new public identifier, a link and a public readback (E5, carried into E7)",
+    "E1 and the update prompts rely on encoded acceptance (short status report; report new / verified / gaps; check real hashes and tests)",
+    "acceptance is per task, not per step: strong, not elite",
+    "E5 acceptance not reached inside E5 (not verified)"
+   ]
+  },
+  "constraint_precision": {
+   "pillar": "P1",
+   "capability": "message",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "a",
+    "E2": "a",
+    "E3": "a",
+    "E4": "a",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "research prompts state constraints with an explicit priority and fallback: privacy of the method over publication, otherwise stop at a draft and report the limitation; no unsupported confirmation or priority claims (E5, carried into E7); equal compute budget across compared methods (E4)",
+    "E1 and the update prompts rely on encoded constraints (fairness rule)",
+    "E5 constraints honoured but not independently checked (not verified)"
+   ]
+  },
+  "artifact_anchoring": {
+   "pillar": "P2",
+   "capability": "retrieval",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "a",
+    "E2": "a",
+    "E3": "a",
+    "E4": "a",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "prompts point to concrete artifacts: a link to the encoded entry procedure (E1; split by a line wrap, the first fetch failed, resolved inside the episode), a named and versioned research protocol (E4), a public record identifier and the name of the required input package (E5), a link to the supplied package (E7)",
+    "one-word update prompts anchor through the encoded procedure, which pins the state index by hash (E2, E3, E6; fairness rule)",
+    "verified: each anchor was resolved and its content checked by hash or by reproduction inside the episode; the reviewer suggested E1 missed for the broken link (see sensitivity)"
+   ]
+  },
+  "evidence_at_decisions": {
+   "pillar": "P2",
+   "capability": "retrieval",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "a",
+    "E2": "a",
+    "E3": "a",
+    "E4": "a",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "the deciding turn carries the data; in E4 the rejected alternative is rejected with a measured statistic",
+    "E5 decision not to publish rests on a reproduced negative result"
+   ]
+  },
+  "progressive_disclosure": {
+   "pillar": "P2",
+   "capability": "message",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "a",
+    "E2": "a",
+    "E3": "a",
+    "E4": "a",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "light start (index projection only); inputs supplied at the decision point after the agent asked; update plans fetch only changed files"
+   ]
+  },
+  "context_economy": {
+   "pillar": "P2",
+   "capability": "configuration",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "a",
+    "E2": "a",
+    "E3": "a",
+    "E4": "a",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "cache-read share of input tokens 0.966-0.994 in every episode; prompts never re-paste standing rules",
+    "large tool outputs in E7 are not re-paste (kept as a descriptive anti-pattern, not a miss)"
+   ]
+  },
+  "agent_state_awareness": {
+   "pillar": "P2",
+   "capability": "message",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E2": "d",
+    "E3": "a",
+    "E4": "a",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "operator turns build on state verified earlier: update commands start from the previously verified state (E3, E6); the research prompt continues from the state index (E4); the update request builds on the existing public record (E5); the supplied input answers the agent's request and the approval answers the agent's verified report (E7)",
+    "E2 had no verified earlier state to build on because the resume point was stale (declined)"
+   ]
+  },
+  "session_boundary_awareness": {
+   "pillar": "P2",
+   "capability": "compaction",
+   "anchor": null,
+   "unmeasured_reason": "extraction-gap",
+   "labels": {},
+   "verified": [],
+   "notes": [
+    "two compaction boundaries (E4, E7); the compacted spans hide how context was re-primed -> extraction-gap, excluded"
+   ]
+  },
+  "understand_before_build": {
+   "pillar": "P3",
+   "capability": "retrieval",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E2": "a",
+    "E4": "a",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E2",
+    "E4",
+    "E5",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "every build starts after reading prior state or reproducing the input: preregistration before code; reference verifier and ablations before the public rewrite; published verifier read before running variants"
+   ]
+  },
+  "root_cause_depth": {
+   "pillar": "P3",
+   "capability": "mutation",
+   "anchor": "strong",
+   "unmeasured_reason": null,
+   "labels": {
+    "E2": "a",
+    "E4": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E4",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "causes named and reproduced (E4 failed hypothesis traced to an input-generator property; E6 aliasing defect reproduced with a counterexample)",
+    "E2 replay failure diagnosed without a durable guard (applied, not verified)"
+   ]
+  },
+  "inspect_before_edit": {
+   "pillar": "P3",
+   "capability": "mutation",
+   "anchor": "developing",
+   "unmeasured_reason": null,
+   "labels": {
+    "E4": "m",
+    "E5": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E5",
+    "E7"
+   ],
+   "notes": [
+    "counted over changes to EXISTING files, Edit tool and in-place shell edits; shell reads (grep, sed -n) count as inspection; brand-new files excluded",
+    "E4: 0 of 14 changes to own freshly written files preceded by a read (missed); E5: 1 of 1; E7: 7 of 9",
+    "overall ratio 8/24 = 0.33 -> developing band; raw extractor gives 0/17 (see sensitivity and counterexamples CE2, CE4, CE5)"
+   ]
+  },
+  "capability_provisioning": {
+   "pillar": "P3",
+   "capability": "configuration",
+   "anchor": "strong",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "a",
+    "E2": "d",
+    "E3": "d",
+    "E4": "a",
+    "E5": "m",
+    "E6": "d",
+    "E7": "a"
+   },
+   "verified": [
+    "E1",
+    "E4"
+   ],
+   "notes": [
+    "delegation briefs carry an isolated working copy, file list, rules and deliverable",
+    "E5 required input not provided up front, only a fallback (missed)",
+    "E7: one delegated fetch targeted a site that turned out unreachable (reach not verified)"
+   ]
+  },
+  "feedback_specificity": {
+   "pillar": "P3",
+   "capability": "message",
+   "anchor": null,
+   "unmeasured_reason": "below-threshold",
+   "labels": {
+    "E4": "m"
+   },
+   "verified": [],
+   "notes": [
+    "one correction-like turn in the window, a general nudge without a specific defect -> below threshold"
+   ]
+  },
+  "delegation_judgment": {
+   "pillar": "P4",
+   "capability": "delegation",
+   "anchor": "strong",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "d",
+    "E2": "d",
+    "E3": "d",
+    "E4": "a",
+    "E5": "d",
+    "E6": "d",
+    "E7": "a"
+   },
+   "verified": [
+    "E4",
+    "E7"
+   ],
+   "notes": [
+    "independent reviews delegated in E4 and E7 (two in parallel in E7); small or strictly sequential work kept inline",
+    "large sequential workloads stayed inline: strong, not elite"
+   ]
+  },
+  "decomposition": {
+   "pillar": "P4",
+   "capability": "delegation",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E2": "a",
+    "E4": "a",
+    "E5": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E2",
+    "E4",
+    "E5",
+    "E7"
+   ],
+   "notes": [
+    "multi-step tasks split into independently verifiable units (task lists of 4-5 units; encoded step lists for updates)"
+   ]
+  },
+  "brief_quality": {
+   "pillar": "P4",
+   "capability": "delegation",
+   "anchor": null,
+   "unmeasured_reason": "below-threshold",
+   "labels": {
+    "E4": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E4",
+    "E7"
+   ],
+   "notes": [
+    "all observed briefs state goal, context, deliverable and a scope guard; only 2 delegation episodes -> below threshold"
+   ]
+  },
+  "parallelism_hygiene": {
+   "pillar": "P4",
+   "capability": "delegation",
+   "anchor": null,
+   "unmeasured_reason": "below-threshold",
+   "labels": {
+    "E4": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E4",
+    "E7"
+   ],
+   "notes": [
+    "parallel reviewers were read-only with disjoint outputs, separate from the builder; 2 episodes -> below threshold"
+   ]
+  },
+  "result_integration": {
+   "pillar": "P4",
+   "capability": "delegation",
+   "anchor": null,
+   "unmeasured_reason": "below-threshold",
+   "labels": {
+    "E4": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E4",
+    "E7"
+   ],
+   "notes": [
+    "delegated findings re-verified before acceptance; citation fixes re-audited; 2 episodes -> below threshold"
+   ]
+  },
+  "decision_rights": {
+   "pillar": "P4",
+   "capability": "delegation",
+   "anchor": "developing",
+   "unmeasured_reason": null,
+   "labels": {
+    "E4": "a",
+    "E5": "d",
+    "E7": "m"
+   },
+   "verified": [
+    "E4"
+   ],
+   "notes": [
+    "E4: pushed only to a new branch; the live pointer stayed untouched and was verified",
+    "E5: nothing published without the input (declined)",
+    "E7: the agent had promised to show the draft before the irreversible public identifier was created, then started publishing without showing it; only the permission guard stopped it; published after explicit approval (missed)"
+   ]
+  },
+  "independent_channel": {
+   "pillar": "P5",
+   "capability": "verification",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "a",
+    "E2": "a",
+    "E3": "a",
+    "E4": "a",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "every completion claim checked by a separate run: tests in a scratch copy, delegated review re-verified, public copy read back and its verifier re-run"
+   ]
+  },
+  "closure": {
+   "pillar": "P5",
+   "capability": "verification",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "a",
+    "E2": "a",
+    "E3": "a",
+    "E4": "a",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "every claim carries a captured result; a readback loop that skipped one file was caught and the file checked before the claim"
+   ]
+  },
+  "falsifiable_acceptance": {
+   "pillar": "P5",
+   "capability": "verification",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "a",
+    "E2": "a",
+    "E3": "a",
+    "E4": "a",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "preregistered hypotheses that failed were reported as failed; negative controls fail where they should; regression on the previous result reproduces it"
+   ]
+  },
+  "steering_calibration": {
+   "pillar": "P5",
+   "capability": "verification",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E2": "d",
+    "E3": "d",
+    "E4": "a",
+    "E5": "a",
+    "E6": "d",
+    "E7": "a"
+   },
+   "verified": [
+    "E4",
+    "E5",
+    "E7"
+   ],
+   "notes": [
+    "E4: a mid-task nudge from the operator to equip the work with agents and tools where useful; an independent adversarial reviewer was added and its findings were re-verified",
+    "E5: publication pre-authorized with explicit stop conditions (missing input: ask; insufficient evidence without exposing the method: stop at a draft); the agent stopped at the first condition",
+    "E7: autonomy widened again once the input was supplied; final approval given after the verified report",
+    "routine updates left hands-off (E2, E3, E6 declined)"
+   ]
+  },
+  "decision_persistence": {
+   "pillar": "P6",
+   "capability": "configuration",
+   "anchor": "strong",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "d",
+    "E2": "a",
+    "E3": "d",
+    "E4": "a",
+    "E5": "m",
+    "E6": "d",
+    "E7": "a"
+   },
+   "verified": [
+    "E4",
+    "E7"
+   ],
+   "notes": [
+    "E4 and E7 decisions persisted with readback",
+    "E2 recovery persisted by the operator as a resume snapshot plus a rule, observed only in E3 (applied, not verified: no credit from a later episode)",
+    "E5 findings left only in chat (missed)"
+   ]
+  },
+  "cross_session_inheritance": {
+   "pillar": "P6",
+   "capability": "configuration",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "a",
+    "E2": "a",
+    "E3": "a",
+    "E4": "a",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+   ],
+   "notes": [
+    "sessions boot from a pinned state index written by earlier sessions; a defect was linked to a recorded earlier lesson",
+    "E7 input not checked against an externally pinned hash (not verified)"
+   ]
+  },
+  "mistake_nonrepetition": {
+   "pillar": "P6",
+   "capability": "mutation",
+   "anchor": "developing",
+   "unmeasured_reason": null,
+   "labels": {
+    "E2": "a",
+    "E4": "m",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E2",
+    "E5",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "E4 new code repeated a recorded lesson about mutable inputs; found later by the operator (missed)",
+    "recorded publication rules (citation checking, no unsupported claims) applied and re-checked in E5 and E7"
+   ]
+  },
+  "rationale_recorded": {
+   "pillar": "P6",
+   "capability": "configuration",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E2": "a",
+    "E4": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E2",
+    "E4",
+    "E7"
+   ],
+   "notes": [
+    "persisted decisions record why and provenance: preregistration addendum before new code; release notes, reproduction guide and audit reports"
+   ]
+  },
+  "recovery_discipline": {
+   "pillar": "P6",
+   "capability": "mutation",
+   "anchor": "strong",
+   "unmeasured_reason": null,
+   "labels": {
+    "E2": "a",
+    "E4": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E4",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "failure -> diagnosis -> recorded obstacle note (E4); defect -> reproduction -> use only through a guard (E6); citation mismatches -> fixes -> clean re-audit (E7); E2 recovered without a guard"
+   ]
+  },
+  "discipline_encoded": {
+   "pillar": "P7",
+   "capability": "configuration",
+   "anchor": "strong",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "a",
+    "E2": "a",
+    "E3": "a",
+    "E4": "a",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "standing rules live in versioned files: two agent instruction files, an entry-point procedure with command aliases, a hash-pinned state index with tests, a preregistration protocol, publication rules (citation checking, no unsupported claims), one CI workflow",
+    "no repository hooks or skills; platform-provided global skills not credited"
+   ]
+  },
+  "config_coverage": {
+   "pillar": "P7",
+   "capability": "configuration",
+   "anchor": "developing",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "a",
+    "E2": "a",
+    "E3": "a",
+    "E4": "m",
+    "E5": "m",
+    "E6": "a",
+    "E7": "m"
+   },
+   "verified": [
+    "E1",
+    "E2",
+    "E3",
+    "E6"
+   ],
+   "notes": [
+    "entry-point format and pin checks honoured in every update",
+    "three task reports (E4, E5, E7) omit the encoded closing rule for task reports (missed)",
+    "the reviewer would also count E1 as missed (its first report omits items an instruction file asks for); see sensitivity"
+   ]
+  },
+  "automation_vs_retyping": {
+   "pillar": "P7",
+   "capability": "configuration",
+   "anchor": "elite",
+   "unmeasured_reason": null,
+   "labels": {
+    "E1": "a",
+    "E2": "a",
+    "E3": "a",
+    "E4": "a",
+    "E5": "a",
+    "E6": "a",
+    "E7": "a"
+   },
+   "verified": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7"
+   ],
+   "notes": [
+    "one-word aliases carry full procedures; protocols are invoked by name rather than retyped"
+   ]
+  }
+ }
+}

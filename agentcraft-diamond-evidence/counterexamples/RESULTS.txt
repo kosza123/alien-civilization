@@ -1,0 +1,18 @@
+agentcraft HEAD 4cf8b6016d926a404681246f63fd0982f2cc6faa (pinned)
+[CE1] REPRODUCED  roll-ups with eligible<=3 containing both sub-signals (exhaustive): got [], documented []
+[CE1] REPRODUCED  official validator, sum roll-up: exit code: got 2, documented 2
+[CE1] REPRODUCED  official validator, sum roll-up: message: got 'error: invalid report: P1: pillar eligible 6 exceeds coverage.task_episodes 3', documented 'error: invalid report: P1: pillar eligible 6 exceeds coverage.task_episodes 3'
+[CE1] REPRODUCED  official validator, roll-up forced under ceiling: exit code: got 2, documented 2
+[CE1] REPRODUCED  official validator, roll-up forced under ceiling: message: got 'error: invalid report: P1.sub_b: containment broken — declined 3 exceeds pillar declined 0', documented 'error: invalid report: P1.sub_b: containment broken — declined 3 exceeds pillar declined 0'
+[CE1] REPRODUCED  same report without an episode count (ceiling skipped): exit code: got 0, documented 0
+[CE2] REPRODUCED  real_prompts (1 typed prompt + 1 compaction summary): got 2, documented 2
+[CE2] REPRODUCED  task_episodes (one task): got 2, documented 2
+[CE2] REPRODUCED  read_before_edit (file was Read before the compaction, edited after): got 0, documented 0
+[CE2] REPRODUCED  inspect_before_edit partition: got {'eligible': 1, 'applied': 0, 'missed': 1, 'declined': 0, 'capability': 'mutation'}, documented {'eligible': 1, 'applied': 0, 'missed': 1, 'declined': 0, 'capability': 'mutation'}
+[CE3] REPRODUCED  decomposition, TaskCreate without Agent: got {'eligible': 0, 'applied': 1, 'missed': 0, 'declined': 0, 'capability': 'delegation'}, documented {'eligible': 0, 'applied': 1, 'missed': 0, 'declined': 0, 'capability': 'delegation'}
+[CE3] REPRODUCED  decomposition, two episodes: got {'eligible': 1, 'applied': 2, 'missed': 0, 'declined': 0, 'capability': 'delegation'}, documented {'eligible': 1, 'applied': 2, 'missed': 0, 'declined': 0, 'capability': 'delegation'}
+[CE4] REPRODUCED  edits counted (one Edit tool call + one in-place shell edit): got 1, documented 1
+[CE4] REPRODUCED  read_before_edit (b.py was grep'd and printed before the Edit): got 0, documented 0
+[CE5] REPRODUCED  inspect_before_edit partition for a new-file Write: got {'eligible': 1, 'applied': 0, 'missed': 1, 'declined': 0, 'capability': 'mutation'}, documented {'eligible': 1, 'applied': 0, 'missed': 1, 'declined': 0, 'capability': 'mutation'}
+
+ALL FINDINGS REPRODUCED

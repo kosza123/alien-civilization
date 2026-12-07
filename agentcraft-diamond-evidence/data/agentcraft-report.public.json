@@ -1,0 +1,1157 @@
+{
+ "agentcraft_version": "2",
+ "brand": "AGENTCRAFT",
+ "generated_at": "2026-12-07",
+ "subject": {
+  "label": "operator+agent pair (anonymized)",
+  "repo_path": null
+ },
+ "coverage": {
+  "sessions": 1,
+  "episodes": 7,
+  "task_episodes": 7,
+  "distinct_active_days": 1,
+  "task_classes_covered": 2,
+  "window": {
+   "from": "2026-12-07",
+   "to": "2026-12-07"
+  },
+  "confidence": "low",
+  "sub_sampled": false
+ },
+ "meta_metrics": {
+  "outcome_rate": {
+   "pct": 86,
+   "completed": 6,
+   "attempted": 7,
+   "note": "E5 ended blocked by a missing input (resolved in E7); descriptive, not part of the score"
+  },
+  "efficiency": {
+   "index": 93,
+   "turns_per_outcome": 1.17,
+   "rework_ratio": 0.07,
+   "context_reuse": 0.99,
+   "note": "index = mean(context_reuse, 1 - rework_ratio, min(1, 1/turns_per_outcome)); inputs measured on the private telemetry, not recomputable here; descriptive, not part of the score"
+  },
+  "verified_rate": {
+   "pct": 94,
+   "verified": 133,
+   "applied": 141
+  },
+  "coverage_ref": "see coverage block"
+ },
+ "weights": {
+  "P1": 0.16,
+  "P2": 0.16,
+  "P3": 0.15,
+  "P4": 0.13,
+  "P5": 0.16,
+  "P6": 0.12,
+  "P7": 0.12
+ },
+ "measurement_status": {
+  "overall": "measured",
+  "note": "compaction partial"
+ },
+ "capability_gating": {
+  "observable": [
+   "message",
+   "retrieval",
+   "mutation",
+   "verification",
+   "delegation",
+   "configuration"
+  ],
+  "partial": [
+   "attachment",
+   "compaction",
+   "branch"
+  ],
+  "gated_out": []
+ },
+ "pillars": {
+  "P1": {
+   "name": "Intent & Framing",
+   "eligible": true,
+   "score": 90,
+   "measurement_status": "measured",
+   "limitations": null,
+   "moat": false,
+   "partition": {
+    "eligible": 28,
+    "applied": 24,
+    "declined": 4,
+    "missed": 0,
+    "verified_outcome": 21
+   },
+   "evidence": [
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "research prompts (E4, E5, E7) name the outcome, scope and explicit non-goals"
+    },
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "research prompts state the need and leave the method open, with conditional trade-offs (if an input is missing ask; if evidence would expose a private method, stop at a draft)"
+    },
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "research prompts carry falsifiable end criteria: preregistered acceptance criteria (E4); a new public identifier, a link and a public readback (E5, carried into E7)"
+    }
+   ],
+   "sub_signals": {
+    "goal_clarity": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "message",
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 6,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "research prompts (E4, E5, E7) name the outcome, scope and explicit non-goals"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E1 is only a pointer to an encoded entry procedure and E2, E3, E6 are one-word aliases of encoded procedures; all four are credited for what those procedures define (fairness rule, an interpretation); see the sensitivity scenario without this credit"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E5 goal not reached inside E5, so not counted as verified"
+      }
+     ]
+    },
+    "problem_framing": {
+     "score": 84,
+     "measurement_status": "measured",
+     "capability": "message",
+     "eligible": 7,
+     "applied": 3,
+     "declined": 4,
+     "missed": 0,
+     "verified_outcome": 3,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "research prompts state the need and leave the method open, with conditional trade-offs (if an input is missing ask; if evidence would expose a private method, stop at a draft)"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "start/update prompts correctly dictate the only valid procedure (declined)"
+      }
+     ]
+    },
+    "acceptance_defined": {
+     "score": 84,
+     "measurement_status": "measured",
+     "capability": "message",
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 6,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "research prompts carry falsifiable end criteria: preregistered acceptance criteria (E4); a new public identifier, a link and a public readback (E5, carried into E7)"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E1 and the update prompts rely on encoded acceptance (short status report; report new / verified / gaps; check real hashes and tests)"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "acceptance is per task, not per step: strong, not elite"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E5 acceptance not reached inside E5 (not verified)"
+      }
+     ]
+    },
+    "constraint_precision": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "message",
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 6,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "research prompts state constraints with an explicit priority and fallback: privacy of the method over publication, otherwise stop at a draft and report the limitation; no unsupported confirmation or priority claims (E5, carried into E7); equal compute budget across compared methods (E4)"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E1 and the update prompts rely on encoded constraints (fairness rule)"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E5 constraints honoured but not independently checked (not verified)"
+      }
+     ]
+    }
+   }
+  },
+  "P2": {
+   "name": "Context & Grounding",
+   "eligible": true,
+   "score": 100,
+   "measurement_status": "measured",
+   "limitations": null,
+   "moat": false,
+   "partition": {
+    "eligible": 34,
+    "applied": 33,
+    "declined": 1,
+    "missed": 0,
+    "verified_outcome": 33
+   },
+   "evidence": [
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "prompts point to concrete artifacts: a link to the encoded entry procedure (E1; split by a line wrap, the first fetch failed, resolved inside the episode), a named and versioned research protocol (E4), a public record identifier and the name of the required input package (E5), a link to the supplied package (E7)"
+    },
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "the deciding turn carries the data; in E4 the rejected alternative is rejected with a measured statistic"
+    },
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "light start (index projection only); inputs supplied at the decision point after the agent asked; update plans fetch only changed files"
+    }
+   ],
+   "sub_signals": {
+    "artifact_anchoring": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "retrieval",
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "prompts point to concrete artifacts: a link to the encoded entry procedure (E1; split by a line wrap, the first fetch failed, resolved inside the episode), a named and versioned research protocol (E4), a public record identifier and the name of the required input package (E5), a link to the supplied package (E7)"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "one-word update prompts anchor through the encoded procedure, which pins the state index by hash (E2, E3, E6; fairness rule)"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "verified: each anchor was resolved and its content checked by hash or by reproduction inside the episode; the reviewer suggested E1 missed for the broken link (see sensitivity)"
+      }
+     ]
+    },
+    "evidence_at_decisions": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "retrieval",
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "the deciding turn carries the data; in E4 the rejected alternative is rejected with a measured statistic"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E5 decision not to publish rests on a reproduced negative result"
+      }
+     ]
+    },
+    "progressive_disclosure": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "message",
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "light start (index projection only); inputs supplied at the decision point after the agent asked; update plans fetch only changed files"
+      }
+     ]
+    },
+    "context_economy": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "configuration",
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "cache-read share of input tokens 0.966-0.994 in every episode; prompts never re-paste standing rules"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "large tool outputs in E7 are not re-paste (kept as a descriptive anti-pattern, not a miss)"
+      }
+     ]
+    },
+    "agent_state_awareness": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "message",
+     "eligible": 6,
+     "applied": 5,
+     "declined": 1,
+     "missed": 0,
+     "verified_outcome": 5,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "operator turns build on state verified earlier: update commands start from the previously verified state (E3, E6); the research prompt continues from the state index (E4); the update request builds on the existing public record (E5); the supplied input answers the agent's request and the approval answers the agent's verified report (E7)"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E2 had no verified earlier state to build on because the resume point was stale (declined)"
+      }
+     ]
+    },
+    "session_boundary_awareness": {
+     "score": null,
+     "measurement_status": "unmeasured",
+     "capability": "compaction",
+     "eligible": 0,
+     "applied": 0,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 0,
+     "limitations": "extraction-gap",
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "two compaction boundaries (E4, E7); the compacted spans hide how context was re-primed -> extraction-gap, excluded"
+      }
+     ]
+    }
+   }
+  },
+  "P3": {
+   "name": "Execution & Diagnosis",
+   "eligible": true,
+   "score": 83,
+   "measurement_status": "measured",
+   "limitations": null,
+   "moat": false,
+   "partition": {
+    "eligible": 19,
+    "applied": 14,
+    "declined": 3,
+    "missed": 2,
+    "verified_outcome": 12
+   },
+   "evidence": [
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "every build starts after reading prior state or reproducing the input: preregistration before code; reference verifier and ablations before the public rewrite; published verifier read before running variants"
+    },
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "causes named and reproduced (E4 failed hypothesis traced to an input-generator property; E6 aliasing defect reproduced with a counterexample)"
+    },
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "counted over changes to EXISTING files, Edit tool and in-place shell edits; shell reads (grep, sed -n) count as inspection; brand-new files excluded"
+    }
+   ],
+   "sub_signals": {
+    "understand_before_build": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "retrieval",
+     "eligible": 5,
+     "applied": 5,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 5,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "every build starts after reading prior state or reproducing the input: preregistration before code; reference verifier and ablations before the public rewrite; published verifier read before running variants"
+      }
+     ]
+    },
+    "root_cause_depth": {
+     "score": 84,
+     "measurement_status": "measured",
+     "capability": "mutation",
+     "eligible": 4,
+     "applied": 4,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 3,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "causes named and reproduced (E4 failed hypothesis traced to an input-generator property; E6 aliasing defect reproduced with a counterexample)"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E2 replay failure diagnosed without a durable guard (applied, not verified)"
+      }
+     ]
+    },
+    "inspect_before_edit": {
+     "score": 64,
+     "measurement_status": "measured",
+     "capability": "mutation",
+     "eligible": 3,
+     "applied": 2,
+     "declined": 0,
+     "missed": 1,
+     "verified_outcome": 2,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "counted over changes to EXISTING files, Edit tool and in-place shell edits; shell reads (grep, sed -n) count as inspection; brand-new files excluded"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E4: 0 of 14 changes to own freshly written files preceded by a read (missed); E5: 1 of 1; E7: 7 of 9"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "overall ratio 8/24 = 0.33 -> developing band; raw extractor gives 0/17 (see sensitivity and counterexamples CE2, CE4, CE5)"
+      }
+     ]
+    },
+    "capability_provisioning": {
+     "score": 84,
+     "measurement_status": "measured",
+     "capability": "configuration",
+     "eligible": 7,
+     "applied": 3,
+     "declined": 3,
+     "missed": 1,
+     "verified_outcome": 2,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "delegation briefs carry an isolated working copy, file list, rules and deliverable"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E5 required input not provided up front, only a fallback (missed)"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E7: one delegated fetch targeted a site that turned out unreachable (reach not verified)"
+      }
+     ]
+    },
+    "feedback_specificity": {
+     "score": null,
+     "measurement_status": "unmeasured",
+     "capability": "message",
+     "eligible": 1,
+     "applied": 0,
+     "declined": 0,
+     "missed": 1,
+     "verified_outcome": 0,
+     "limitations": "below-threshold",
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "one correction-like turn in the window, a general nudge without a specific defect -> below threshold"
+      }
+     ]
+    }
+   }
+  },
+  "P4": {
+   "name": "Orchestration",
+   "eligible": true,
+   "score": 83,
+   "measurement_status": "measured",
+   "limitations": null,
+   "moat": false,
+   "partition": {
+    "eligible": 14,
+    "applied": 7,
+    "declined": 6,
+    "missed": 1,
+    "verified_outcome": 7
+   },
+   "evidence": [
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "independent reviews delegated in E4 and E7 (two in parallel in E7); small or strictly sequential work kept inline"
+    },
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "multi-step tasks split into independently verifiable units (task lists of 4-5 units; encoded step lists for updates)"
+    },
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "E4: pushed only to a new branch; the live pointer stayed untouched and was verified"
+    }
+   ],
+   "sub_signals": {
+    "delegation_judgment": {
+     "score": 84,
+     "measurement_status": "measured",
+     "capability": "delegation",
+     "eligible": 7,
+     "applied": 2,
+     "declined": 5,
+     "missed": 0,
+     "verified_outcome": 2,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "independent reviews delegated in E4 and E7 (two in parallel in E7); small or strictly sequential work kept inline"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "large sequential workloads stayed inline: strong, not elite"
+      }
+     ]
+    },
+    "decomposition": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "delegation",
+     "eligible": 4,
+     "applied": 4,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 4,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "multi-step tasks split into independently verifiable units (task lists of 4-5 units; encoded step lists for updates)"
+      }
+     ]
+    },
+    "brief_quality": {
+     "score": null,
+     "measurement_status": "unmeasured",
+     "capability": "delegation",
+     "eligible": 2,
+     "applied": 2,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 2,
+     "limitations": "below-threshold",
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "all observed briefs state goal, context, deliverable and a scope guard; only 2 delegation episodes -> below threshold"
+      }
+     ]
+    },
+    "parallelism_hygiene": {
+     "score": null,
+     "measurement_status": "unmeasured",
+     "capability": "delegation",
+     "eligible": 2,
+     "applied": 2,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 2,
+     "limitations": "below-threshold",
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "parallel reviewers were read-only with disjoint outputs, separate from the builder; 2 episodes -> below threshold"
+      }
+     ]
+    },
+    "result_integration": {
+     "score": null,
+     "measurement_status": "unmeasured",
+     "capability": "delegation",
+     "eligible": 2,
+     "applied": 2,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 2,
+     "limitations": "below-threshold",
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "delegated findings re-verified before acceptance; citation fixes re-audited; 2 episodes -> below threshold"
+      }
+     ]
+    },
+    "decision_rights": {
+     "score": 64,
+     "measurement_status": "measured",
+     "capability": "delegation",
+     "eligible": 3,
+     "applied": 1,
+     "declined": 1,
+     "missed": 1,
+     "verified_outcome": 1,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E4: pushed only to a new branch; the live pointer stayed untouched and was verified"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E5: nothing published without the input (declined)"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E7: the agent had promised to show the draft before the irreversible public identifier was created, then started publishing without showing it; only the permission guard stopped it; published after explicit approval (missed)"
+      }
+     ]
+    }
+   }
+  },
+  "P5": {
+   "name": "Verification",
+   "eligible": true,
+   "score": 100,
+   "measurement_status": "measured",
+   "limitations": null,
+   "moat": false,
+   "partition": {
+    "eligible": 27,
+    "applied": 24,
+    "declined": 3,
+    "missed": 0,
+    "verified_outcome": 24
+   },
+   "evidence": [
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "every completion claim checked by a separate run: tests in a scratch copy, delegated review re-verified, public copy read back and its verifier re-run"
+    },
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "every claim carries a captured result; a readback loop that skipped one file was caught and the file checked before the claim"
+    },
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "preregistered hypotheses that failed were reported as failed; negative controls fail where they should; regression on the previous result reproduces it"
+    }
+   ],
+   "sub_signals": {
+    "independent_channel": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "verification",
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "every completion claim checked by a separate run: tests in a scratch copy, delegated review re-verified, public copy read back and its verifier re-run"
+      }
+     ]
+    },
+    "closure": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "verification",
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "every claim carries a captured result; a readback loop that skipped one file was caught and the file checked before the claim"
+      }
+     ]
+    },
+    "falsifiable_acceptance": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "verification",
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "preregistered hypotheses that failed were reported as failed; negative controls fail where they should; regression on the previous result reproduces it"
+      }
+     ]
+    },
+    "steering_calibration": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "verification",
+     "eligible": 6,
+     "applied": 3,
+     "declined": 3,
+     "missed": 0,
+     "verified_outcome": 3,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E4: a mid-task nudge from the operator to equip the work with agents and tools where useful; an independent adversarial reviewer was added and its findings were re-verified"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E5: publication pre-authorized with explicit stop conditions (missing input: ask; insufficient evidence without exposing the method: stop at a draft); the agent stopped at the first condition"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E7: autonomy widened again once the input was supplied; final approval given after the verified report"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "routine updates left hands-off (E2, E3, E6 declined)"
+      }
+     ]
+    }
+   }
+  },
+  "P6": {
+   "name": "Memory & Continuity",
+   "eligible": true,
+   "score": 86,
+   "measurement_status": "measured",
+   "limitations": null,
+   "moat": true,
+   "partition": {
+    "eligible": 26,
+    "applied": 21,
+    "declined": 3,
+    "missed": 2,
+    "verified_outcome": 18
+   },
+   "evidence": [
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "E4 and E7 decisions persisted with readback"
+    },
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "sessions boot from a pinned state index written by earlier sessions; a defect was linked to a recorded earlier lesson"
+    },
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "E4 new code repeated a recorded lesson about mutable inputs; found later by the operator (missed)"
+    }
+   ],
+   "sub_signals": {
+    "decision_persistence": {
+     "score": 84,
+     "measurement_status": "measured",
+     "capability": "configuration",
+     "eligible": 7,
+     "applied": 3,
+     "declined": 3,
+     "missed": 1,
+     "verified_outcome": 2,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E4 and E7 decisions persisted with readback"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E2 recovery persisted by the operator as a resume snapshot plus a rule, observed only in E3 (applied, not verified: no credit from a later episode)"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E5 findings left only in chat (missed)"
+      }
+     ]
+    },
+    "cross_session_inheritance": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "configuration",
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 6,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "sessions boot from a pinned state index written by earlier sessions; a defect was linked to a recorded earlier lesson"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E7 input not checked against an externally pinned hash (not verified)"
+      }
+     ]
+    },
+    "mistake_nonrepetition": {
+     "score": 64,
+     "measurement_status": "measured",
+     "capability": "mutation",
+     "eligible": 5,
+     "applied": 4,
+     "declined": 0,
+     "missed": 1,
+     "verified_outcome": 4,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "E4 new code repeated a recorded lesson about mutable inputs; found later by the operator (missed)"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "recorded publication rules (citation checking, no unsupported claims) applied and re-checked in E5 and E7"
+      }
+     ]
+    },
+    "rationale_recorded": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "configuration",
+     "eligible": 3,
+     "applied": 3,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 3,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "persisted decisions record why and provenance: preregistration addendum before new code; release notes, reproduction guide and audit reports"
+      }
+     ]
+    },
+    "recovery_discipline": {
+     "score": 84,
+     "measurement_status": "measured",
+     "capability": "mutation",
+     "eligible": 4,
+     "applied": 4,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 3,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "failure -> diagnosis -> recorded obstacle note (E4); defect -> reproduction -> use only through a guard (E6); citation mismatches -> fixes -> clean re-audit (E7); E2 recovered without a guard"
+      }
+     ]
+    }
+   }
+  },
+  "P7": {
+   "name": "System-Discipline",
+   "eligible": true,
+   "score": 80,
+   "measurement_status": "measured",
+   "limitations": null,
+   "moat": true,
+   "partition": {
+    "eligible": 21,
+    "applied": 18,
+    "declined": 0,
+    "missed": 3,
+    "verified_outcome": 18
+   },
+   "evidence": [
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "standing rules live in versioned files: two agent instruction files, an entry-point procedure with command aliases, a hash-pinned state index with tests, a preregistration protocol, publication rules (citation checking, no unsupported claims), one CI workflow"
+    },
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "entry-point format and pin checks honoured in every update"
+    },
+    {
+     "session": "anon",
+     "turn": 0,
+     "note": "one-word aliases carry full procedures; protocols are invoked by name rather than retyped"
+    }
+   ],
+   "sub_signals": {
+    "discipline_encoded": {
+     "score": 84,
+     "measurement_status": "measured",
+     "capability": "configuration",
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "standing rules live in versioned files: two agent instruction files, an entry-point procedure with command aliases, a hash-pinned state index with tests, a preregistration protocol, publication rules (citation checking, no unsupported claims), one CI workflow"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "no repository hooks or skills; platform-provided global skills not credited"
+      }
+     ]
+    },
+    "config_coverage": {
+     "score": 57,
+     "measurement_status": "measured",
+     "capability": "configuration",
+     "eligible": 7,
+     "applied": 4,
+     "declined": 0,
+     "missed": 3,
+     "verified_outcome": 4,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "entry-point format and pin checks honoured in every update"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "three task reports (E4, E5, E7) omit the encoded closing rule for task reports (missed)"
+      },
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "the reviewer would also count E1 as missed (its first report omits items an instruction file asks for); see sensitivity"
+      }
+     ]
+    },
+    "automation_vs_retyping": {
+     "score": 100,
+     "measurement_status": "measured",
+     "capability": "configuration",
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "limitations": null,
+     "evidence": [
+      {
+       "session": "anon",
+       "turn": 0,
+       "note": "one-word aliases carry full procedures; protocols are invoked by name rather than retyped"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "overall": {
+  "score": 90,
+  "tier": "diamond",
+  "score_exact": 89.67,
+  "sensitivity": {
+   "raw_extractor_inspect_before_edit_0_of_3": 87.27,
+   "no_fairness_credit_for_encoded_procedure_prompts_E1_E2_E3_E6": 83.4,
+   "reviewer_reading_inspect_E4_applied_strong": 90.42,
+   "escaped_E4_defect_counted_as_P5_miss": 89.03,
+   "decision_rights_anchor_strong_67": 89.8,
+   "config_coverage_E1_also_missed": 89.11,
+   "artifact_anchoring_E1_missed": 89.22,
+   "baseline": 89.67,
+   "range": [
+    83.4,
+    90.42
+   ],
+   "stress_test_every_elite_anchor_judged_strong_outside_range": 80.82
+  }
+ },
+ "coaching": [
+  {
+   "pillar": "P1",
+   "sub_signal": "problem_framing",
+   "title": "Raise problem_framing (score 84)",
+   "weak": "no missed episode; the score is capped by the anchor tier judged for this sub-signal (84)",
+   "why": "lowest measured sub-signal in this pillar",
+   "how": "turn each missed episode into applied; see docs/EVIDENCE.md",
+   "example": "",
+   "evidence_excerpt": "no missed episode; the score is capped by the anchor tier judged for this sub-signal (84)",
+   "retest_tip": "relabel in data/counters.json and re-run tools/recompute.py"
+  },
+  {
+   "pillar": "P3",
+   "sub_signal": "inspect_before_edit",
+   "title": "Raise inspect_before_edit (score 64)",
+   "weak": "E4: 0 of 14 changes to own freshly written files preceded by a read (missed); E5: 1 of 1; E7: 7 of 9",
+   "why": "lowest measured sub-signal in this pillar",
+   "how": "turn each missed episode into applied; see docs/EVIDENCE.md",
+   "example": "",
+   "evidence_excerpt": "E4: 0 of 14 changes to own freshly written files preceded by a read (missed); E5: 1 of 1; E7: 7 of 9",
+   "retest_tip": "relabel in data/counters.json and re-run tools/recompute.py"
+  },
+  {
+   "pillar": "P4",
+   "sub_signal": "decision_rights",
+   "title": "Raise decision_rights (score 64)",
+   "weak": "E7: the agent had promised to show the draft before the irreversible public identifier was created, then started publishing without showing it; only the permission guard stopped it; published after explicit approval (missed)",
+   "why": "lowest measured sub-signal in this pillar",
+   "how": "turn each missed episode into applied; see docs/EVIDENCE.md",
+   "example": "",
+   "evidence_excerpt": "E7: the agent had promised to show the draft before the irreversible public identifier was created, then started publishing without showing it; only the permission guard stopped it; published after explicit approval (missed)",
+   "retest_tip": "relabel in data/counters.json and re-run tools/recompute.py"
+  },
+  {
+   "pillar": "P6",
+   "sub_signal": "mistake_nonrepetition",
+   "title": "Raise mistake_nonrepetition (score 64)",
+   "weak": "E4 new code repeated a recorded lesson about mutable inputs; found later by the operator (missed)",
+   "why": "lowest measured sub-signal in this pillar",
+   "how": "turn each missed episode into applied; see docs/EVIDENCE.md",
+   "example": "",
+   "evidence_excerpt": "E4 new code repeated a recorded lesson about mutable inputs; found later by the operator (missed)",
+   "retest_tip": "relabel in data/counters.json and re-run tools/recompute.py"
+  },
+  {
+   "pillar": "P7",
+   "sub_signal": "config_coverage",
+   "title": "Raise config_coverage (score 57)",
+   "weak": "three task reports (E4, E5, E7) omit the encoded closing rule for task reports (missed)",
+   "why": "lowest measured sub-signal in this pillar",
+   "how": "turn each missed episode into applied; see docs/EVIDENCE.md",
+   "example": "",
+   "evidence_excerpt": "three task reports (E4, E5, E7) omit the encoded closing rule for task reports (missed)",
+   "retest_tip": "relabel in data/counters.json and re-run tools/recompute.py"
+  }
+ ],
+ "trend": [
+  {
+   "week": "2026-W50",
+   "overall": 90,
+   "P6": 86,
+   "P7": 80
+  }
+ ],
+ "config": {
+  "target": 95,
+  "tier_bands": {
+   "diamond": 85,
+   "gold": 75,
+   "silver": 65
+  },
+  "credit_positive": true,
+  "fairness_rule": true,
+  "measurement_threshold": 3
+ }
+}

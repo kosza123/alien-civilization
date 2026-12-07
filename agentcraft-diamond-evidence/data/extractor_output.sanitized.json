@@ -1,0 +1,434 @@
+{
+ "schema": "agentcraft-diamond-evidence/extractor-output-sanitized/1",
+ "produced_by": "official agentcraft_extract.py at the pinned commit, run once over the assessed session (window cut at the assessment prompt plus about 5 minutes)",
+ "removed": [
+  "session identifiers",
+  "absolute timestamps (replaced by minutes from window start)",
+  "project slug",
+  "repository path and file paths",
+  "evidence_excerpts (they quote file names)",
+  "connector tool names (aggregated)",
+  "sampled file sizes"
+ ],
+ "agentcraft_extract_version": "2",
+ "window": {
+  "from": "2026-12-07",
+  "to": "2026-12-07",
+  "distinct_active_days": 1
+ },
+ "coverage": {
+  "sessions_read": 1,
+  "sessions_total": 1,
+  "sub_sampled": false,
+  "task_episodes": 10
+ },
+ "aggregate_counts": {
+  "total_tool_uses": 352,
+  "real_prompts": 10,
+  "total_user_turns": 365,
+  "edits": 17,
+  "read_before_edit": 0,
+  "inspect_before_edit_ratio": 0.0,
+  "verify_runs": 72,
+  "agent_spawns": 4,
+  "taskcreate": 13,
+  "thinking_turns": 306,
+  "root_cause_mentions": 7,
+  "top_tools": [
+   [
+    "Bash",
+    272
+   ],
+   [
+    "Write",
+    16
+   ],
+   [
+    "TaskUpdate",
+    15
+   ],
+   [
+    "TaskCreate",
+    13
+   ],
+   [
+    "ToolSearch",
+    8
+   ],
+   [
+    "Read",
+    5
+   ],
+   [
+    "Agent",
+    4
+   ],
+   [
+    "SendUserFile",
+    2
+   ],
+   [
+    "WebSearch",
+    2
+   ],
+   [
+    "Edit",
+    1
+   ],
+   [
+    "connector tools (mcp__*, names withheld)",
+    10
+   ],
+   [
+    "other tools outside the extractor top-15 list",
+    4
+   ]
+  ]
+ },
+ "episode_partitions": {
+  "inspect_before_edit": {
+   "eligible": 3,
+   "applied": 0,
+   "missed": 3,
+   "declined": 0,
+   "capability": "mutation"
+  },
+  "closure": {
+   "eligible": 3,
+   "applied": 3,
+   "missed": 0,
+   "declined": 0,
+   "capability": "verification"
+  },
+  "root_cause_depth": {
+   "eligible": 2,
+   "applied": 1,
+   "missed": 1,
+   "declined": 0,
+   "capability": "mutation"
+  },
+  "delegation_judgment": {
+   "eligible": 10,
+   "applied": 2,
+   "missed": 0,
+   "declined": 8,
+   "capability": "delegation"
+  },
+  "decomposition": {
+   "eligible": 2,
+   "applied": 3,
+   "missed": 0,
+   "declined": 0,
+   "capability": "delegation"
+  }
+ },
+ "task_class_hist": {
+  "feature": 5,
+  "test": 1,
+  "bugfix": 2,
+  "ops": 2
+ },
+ "capability_gating": {
+  "observable": [
+   "message",
+   "retrieval",
+   "mutation",
+   "verification",
+   "delegation",
+   "configuration"
+  ],
+  "partial": [
+   "attachment",
+   "compaction",
+   "branch"
+  ],
+  "gated_out": []
+ },
+ "episodes": [
+  {
+   "idx": 1,
+   "task_class": "feature",
+   "tools": 18,
+   "reads": 0,
+   "edits": 0,
+   "read_before_edit": 0,
+   "edit_after_read_miss": 0,
+   "has_edit": false,
+   "inspect_applied": false,
+   "verify_runs": 7,
+   "verify_applied": false,
+   "verify_missed": false,
+   "agent_spawns": 0,
+   "delegated": false,
+   "taskcreate": 0,
+   "decomposed": false,
+   "thinking_turns": 13,
+   "thought_first": true,
+   "root_cause_hits": 0,
+   "diagnosis_eligible": false,
+   "root_cause_named": false,
+   "minutes_from_window_start": 0.0,
+   "assessment_episode": "E1",
+   "record_kind": "prompt"
+  },
+  {
+   "idx": 2,
+   "task_class": "feature",
+   "tools": 36,
+   "reads": 0,
+   "edits": 0,
+   "read_before_edit": 0,
+   "edit_after_read_miss": 0,
+   "has_edit": false,
+   "inspect_applied": false,
+   "verify_runs": 17,
+   "verify_applied": false,
+   "verify_missed": false,
+   "agent_spawns": 0,
+   "delegated": false,
+   "taskcreate": 0,
+   "decomposed": false,
+   "thinking_turns": 38,
+   "thought_first": true,
+   "root_cause_hits": 0,
+   "diagnosis_eligible": false,
+   "root_cause_named": false,
+   "minutes_from_window_start": 3.1,
+   "assessment_episode": "E2",
+   "record_kind": "prompt"
+  },
+  {
+   "idx": 3,
+   "task_class": "feature",
+   "tools": 12,
+   "reads": 0,
+   "edits": 0,
+   "read_before_edit": 0,
+   "edit_after_read_miss": 0,
+   "has_edit": false,
+   "inspect_applied": false,
+   "verify_runs": 6,
+   "verify_applied": false,
+   "verify_missed": false,
+   "agent_spawns": 0,
+   "delegated": false,
+   "taskcreate": 0,
+   "decomposed": false,
+   "thinking_turns": 16,
+   "thought_first": true,
+   "root_cause_hits": 0,
+   "diagnosis_eligible": false,
+   "root_cause_named": false,
+   "minutes_from_window_start": 32.9,
+   "assessment_episode": "E3",
+   "record_kind": "prompt"
+  },
+  {
+   "idx": 4,
+   "task_class": "test",
+   "tools": 41,
+   "reads": 0,
+   "edits": 5,
+   "read_before_edit": 0,
+   "edit_after_read_miss": 5,
+   "has_edit": true,
+   "inspect_applied": false,
+   "verify_runs": 5,
+   "verify_applied": true,
+   "verify_missed": false,
+   "agent_spawns": 0,
+   "delegated": false,
+   "taskcreate": 5,
+   "decomposed": true,
+   "thinking_turns": 38,
+   "thought_first": true,
+   "root_cause_hits": 0,
+   "diagnosis_eligible": false,
+   "root_cause_named": false,
+   "minutes_from_window_start": 40.0,
+   "assessment_episode": "E4",
+   "record_kind": "prompt"
+  },
+  {
+   "idx": 5,
+   "task_class": "bugfix",
+   "tools": 85,
+   "reads": 2,
+   "edits": 11,
+   "read_before_edit": 0,
+   "edit_after_read_miss": 11,
+   "has_edit": true,
+   "inspect_applied": false,
+   "verify_runs": 14,
+   "verify_applied": true,
+   "verify_missed": false,
+   "agent_spawns": 1,
+   "delegated": true,
+   "taskcreate": 0,
+   "decomposed": false,
+   "thinking_turns": 79,
+   "thought_first": true,
+   "root_cause_hits": 0,
+   "diagnosis_eligible": true,
+   "root_cause_named": false,
+   "minutes_from_window_start": 61.8,
+   "assessment_episode": "E4",
+   "record_kind": "compaction summary counted as a prompt (CE2)"
+  },
+  {
+   "idx": 6,
+   "task_class": "ops",
+   "tools": 13,
+   "reads": 0,
+   "edits": 0,
+   "read_before_edit": 0,
+   "edit_after_read_miss": 0,
+   "has_edit": false,
+   "inspect_applied": false,
+   "verify_runs": 1,
+   "verify_applied": false,
+   "verify_missed": false,
+   "agent_spawns": 0,
+   "delegated": false,
+   "taskcreate": 0,
+   "decomposed": false,
+   "thinking_turns": 10,
+   "thought_first": true,
+   "root_cause_hits": 0,
+   "diagnosis_eligible": false,
+   "root_cause_named": false,
+   "minutes_from_window_start": 93.7,
+   "assessment_episode": "E5",
+   "record_kind": "prompt"
+  },
+  {
+   "idx": 7,
+   "task_class": "feature",
+   "tools": 8,
+   "reads": 0,
+   "edits": 0,
+   "read_before_edit": 0,
+   "edit_after_read_miss": 0,
+   "has_edit": false,
+   "inspect_applied": false,
+   "verify_runs": 4,
+   "verify_applied": false,
+   "verify_missed": false,
+   "agent_spawns": 0,
+   "delegated": false,
+   "taskcreate": 0,
+   "decomposed": false,
+   "thinking_turns": 11,
+   "thought_first": true,
+   "root_cause_hits": 0,
+   "diagnosis_eligible": false,
+   "root_cause_named": false,
+   "minutes_from_window_start": 103.4,
+   "assessment_episode": "E6",
+   "record_kind": "prompt"
+  },
+  {
+   "idx": 8,
+   "task_class": "feature",
+   "tools": 15,
+   "reads": 0,
+   "edits": 0,
+   "read_before_edit": 0,
+   "edit_after_read_miss": 0,
+   "has_edit": false,
+   "inspect_applied": false,
+   "verify_runs": 0,
+   "verify_applied": false,
+   "verify_missed": false,
+   "agent_spawns": 0,
+   "delegated": false,
+   "taskcreate": 4,
+   "decomposed": true,
+   "thinking_turns": 10,
+   "thought_first": true,
+   "root_cause_hits": 0,
+   "diagnosis_eligible": false,
+   "root_cause_named": false,
+   "minutes_from_window_start": 105.6,
+   "assessment_episode": "E7",
+   "record_kind": "prompt"
+  },
+  {
+   "idx": 9,
+   "task_class": "bugfix",
+   "tools": 84,
+   "reads": 3,
+   "edits": 1,
+   "read_before_edit": 0,
+   "edit_after_read_miss": 1,
+   "has_edit": true,
+   "inspect_applied": false,
+   "verify_runs": 10,
+   "verify_applied": true,
+   "verify_missed": false,
+   "agent_spawns": 3,
+   "delegated": true,
+   "taskcreate": 0,
+   "decomposed": false,
+   "thinking_turns": 60,
+   "thought_first": true,
+   "root_cause_hits": 7,
+   "diagnosis_eligible": true,
+   "root_cause_named": true,
+   "minutes_from_window_start": 110.7,
+   "assessment_episode": "E7",
+   "record_kind": "compaction summary counted as a prompt (CE2)"
+  },
+  {
+   "idx": 10,
+   "task_class": "ops",
+   "tools": 40,
+   "reads": 0,
+   "edits": 0,
+   "read_before_edit": 0,
+   "edit_after_read_miss": 0,
+   "has_edit": false,
+   "inspect_applied": false,
+   "verify_runs": 8,
+   "verify_applied": false,
+   "verify_missed": false,
+   "agent_spawns": 0,
+   "delegated": false,
+   "taskcreate": 4,
+   "decomposed": true,
+   "thinking_turns": 31,
+   "thought_first": true,
+   "root_cause_hits": 0,
+   "diagnosis_eligible": false,
+   "root_cause_named": false,
+   "minutes_from_window_start": 156.5,
+   "assessment_episode": "excluded",
+   "record_kind": "the assessment prompt itself (excluded from scoring)"
+  }
+ ],
+ "discipline_surface": {
+  "has_config": true,
+  "standing_rule_lines": "withheld (would fingerprint private files)",
+  "skills_count": 2,
+  "hooks_present": false,
+  "memory_artifacts": 0,
+  "files": [
+   {
+    "kind": "repo instruction files",
+    "count": 2,
+    "lines": "withheld"
+   },
+   {
+    "kind": "global skills directory",
+    "skills": 2
+   }
+  ],
+  "scanned": "repo-local instruction files + global user configuration"
+ },
+ "how_the_assessment_used_it": {
+  "task_episodes": "10 -> 7: two compaction summaries are not prompts (CE2); the assessment prompt is excluded",
+  "inspect_before_edit": "0/3 not used as is: shell reads count, new files excluded (CE4, CE5); kept as a sensitivity scenario",
+  "decomposition": "not used: applied 3 > eligible 2 (CE3)",
+  "closure, root_cause_depth, delegation_judgment": "re-labelled per assessment episode by hand; see data/counters.json"
+ }
+}

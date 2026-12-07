@@ -1,0 +1,434 @@
+{
+ "schema": "agentcraft-diamond-evidence/reviewer-counters/1",
+ "what": "phase-1 counts of the independent reviewer, written before it opened the scorer's files; numbers only (the reviewer's evidence pointers quote private history and are withheld)",
+ "note_on_scores": "the reviewer shaped scores inside the anchor band; the scorer used the literal derivation (clamp of the partition rate). Partitions are comparable; scores are not directly.",
+ "task_episodes": 7,
+ "overall_exact": 87.919,
+ "overall": 88,
+ "tier": "diamond",
+ "verified_rate": {
+  "verified": 135,
+  "applied": 147,
+  "pct": 91.8
+ },
+ "pillars": {
+  "P1": {
+   "score": 91.8,
+   "partition_sum": {
+    "eligible": 28,
+    "applied": 24,
+    "declined": 4,
+    "missed": 0,
+    "verified_outcome": 20
+   },
+   "sub_signals": {
+    "goal_clarity": {
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 6,
+     "base": 100,
+     "score": 95,
+     "measurement_status": "measured"
+    },
+    "problem_framing": {
+     "eligible": 7,
+     "applied": 3,
+     "declined": 4,
+     "missed": 0,
+     "verified_outcome": 2,
+     "base": 100,
+     "score": 90,
+     "measurement_status": "measured"
+    },
+    "acceptance_defined": {
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 6,
+     "base": 100,
+     "score": 92,
+     "measurement_status": "measured"
+    },
+    "constraint_precision": {
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 6,
+     "base": 100,
+     "score": 90,
+     "measurement_status": "measured"
+    }
+   }
+  },
+  "P2": {
+   "score": 88.33,
+   "partition_sum": {
+    "eligible": 36,
+    "applied": 36,
+    "declined": 0,
+    "missed": 0,
+    "verified_outcome": 35
+   },
+   "sub_signals": {
+    "artifact_anchoring": {
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "base": 100,
+     "score": 84,
+     "measurement_status": "measured"
+    },
+    "evidence_at_decisions": {
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "base": 100,
+     "score": 90,
+     "measurement_status": "measured"
+    },
+    "progressive_disclosure": {
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 6,
+     "base": 100,
+     "score": 92,
+     "measurement_status": "measured"
+    },
+    "context_economy": {
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "base": 100,
+     "score": 96,
+     "measurement_status": "measured"
+    },
+    "agent_state_awareness": {
+     "eligible": 5,
+     "applied": 5,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 5,
+     "base": 100,
+     "score": 88,
+     "measurement_status": "measured"
+    },
+    "session_boundary_awareness": {
+     "eligible": 3,
+     "applied": 3,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 3,
+     "base": 100,
+     "score": 80,
+     "measurement_status": "measured"
+    }
+   }
+  },
+  "P3": {
+   "score": 90.5,
+   "partition_sum": {
+    "eligible": 20,
+    "applied": 16,
+    "declined": 4,
+    "missed": 0,
+    "verified_outcome": 14
+   },
+   "sub_signals": {
+    "understand_before_build": {
+     "eligible": 6,
+     "applied": 6,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 6,
+     "base": 100,
+     "score": 95,
+     "measurement_status": "measured"
+    },
+    "root_cause_depth": {
+     "eligible": 4,
+     "applied": 4,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 3,
+     "base": 100,
+     "score": 92,
+     "measurement_status": "measured"
+    },
+    "inspect_before_edit": {
+     "eligible": 3,
+     "applied": 3,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 3,
+     "base": 100,
+     "score": 90,
+     "measurement_status": "measured"
+    },
+    "capability_provisioning": {
+     "eligible": 7,
+     "applied": 3,
+     "declined": 4,
+     "missed": 0,
+     "verified_outcome": 2,
+     "base": 100,
+     "score": 85,
+     "measurement_status": "measured"
+    },
+    "feedback_specificity": {
+     "eligible": 1,
+     "applied": 0,
+     "declined": 0,
+     "missed": 1,
+     "verified_outcome": 0,
+     "base": 0,
+     "score": null,
+     "measurement_status": "unmeasured",
+     "limitations": "below-threshold"
+    }
+   }
+  },
+  "P4": {
+   "score": 82.67,
+   "partition_sum": {
+    "eligible": 14,
+    "applied": 8,
+    "declined": 5,
+    "missed": 1,
+    "verified_outcome": 7
+   },
+   "sub_signals": {
+    "delegation_judgment": {
+     "eligible": 7,
+     "applied": 2,
+     "declined": 5,
+     "missed": 0,
+     "verified_outcome": 2,
+     "base": 100,
+     "score": 90,
+     "measurement_status": "measured"
+    },
+    "decomposition": {
+     "eligible": 3,
+     "applied": 3,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 2,
+     "base": 100,
+     "score": 90,
+     "measurement_status": "measured"
+    },
+    "brief_quality": {
+     "eligible": 2,
+     "applied": 2,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 2,
+     "base": 100,
+     "score": null,
+     "measurement_status": "unmeasured",
+     "limitations": "below-threshold"
+    },
+    "parallelism_hygiene": {
+     "eligible": 2,
+     "applied": 2,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 1,
+     "base": 100,
+     "score": null,
+     "measurement_status": "unmeasured",
+     "limitations": "below-threshold"
+    },
+    "result_integration": {
+     "eligible": 2,
+     "applied": 2,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 2,
+     "base": 100,
+     "score": null,
+     "measurement_status": "unmeasured",
+     "limitations": "below-threshold"
+    },
+    "decision_rights": {
+     "eligible": 4,
+     "applied": 3,
+     "declined": 0,
+     "missed": 1,
+     "verified_outcome": 3,
+     "base": 75,
+     "score": 68,
+     "measurement_status": "measured"
+    }
+   }
+  },
+  "P5": {
+   "score": 91.75,
+   "partition_sum": {
+    "eligible": 24,
+    "applied": 24,
+    "declined": 0,
+    "missed": 0,
+    "verified_outcome": 23
+   },
+   "sub_signals": {
+    "independent_channel": {
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "base": 100,
+     "score": 92,
+     "measurement_status": "measured"
+    },
+    "closure": {
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "base": 100,
+     "score": 95,
+     "measurement_status": "measured"
+    },
+    "falsifiable_acceptance": {
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "base": 100,
+     "score": 95,
+     "measurement_status": "measured"
+    },
+    "steering_calibration": {
+     "eligible": 3,
+     "applied": 3,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 2,
+     "base": 100,
+     "score": 85,
+     "measurement_status": "measured"
+    }
+   }
+  },
+  "P6": {
+   "score": 80.8,
+   "partition_sum": {
+    "eligible": 22,
+    "applied": 19,
+    "declined": 1,
+    "missed": 2,
+    "verified_outcome": 17
+   },
+   "sub_signals": {
+    "decision_persistence": {
+     "eligible": 5,
+     "applied": 3,
+     "declined": 1,
+     "missed": 1,
+     "verified_outcome": 3,
+     "base": 80,
+     "score": 80,
+     "measurement_status": "measured"
+    },
+    "cross_session_inheritance": {
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 6,
+     "base": 100,
+     "score": 88,
+     "measurement_status": "measured"
+    },
+    "mistake_nonrepetition": {
+     "eligible": 3,
+     "applied": 2,
+     "declined": 0,
+     "missed": 1,
+     "verified_outcome": 2,
+     "base": 67,
+     "score": 62,
+     "measurement_status": "measured"
+    },
+    "rationale_recorded": {
+     "eligible": 4,
+     "applied": 4,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 4,
+     "base": 100,
+     "score": 92,
+     "measurement_status": "measured"
+    },
+    "recovery_discipline": {
+     "eligible": 3,
+     "applied": 3,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 2,
+     "base": 100,
+     "score": 82,
+     "measurement_status": "measured"
+    }
+   }
+  },
+  "P7": {
+   "score": 86.67,
+   "partition_sum": {
+    "eligible": 21,
+    "applied": 20,
+    "declined": 0,
+    "missed": 1,
+    "verified_outcome": 19
+   },
+   "sub_signals": {
+    "discipline_encoded": {
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 6,
+     "base": 100,
+     "score": 88,
+     "measurement_status": "measured"
+    },
+    "config_coverage": {
+     "eligible": 7,
+     "applied": 6,
+     "declined": 0,
+     "missed": 1,
+     "verified_outcome": 6,
+     "base": 86,
+     "score": 82,
+     "measurement_status": "measured"
+    },
+    "automation_vs_retyping": {
+     "eligible": 7,
+     "applied": 7,
+     "declined": 0,
+     "missed": 0,
+     "verified_outcome": 7,
+     "base": 100,
+     "score": 90,
+     "measurement_status": "measured"
+    }
+   }
+  }
+ }
+}
